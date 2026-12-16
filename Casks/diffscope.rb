@@ -13,15 +13,16 @@ cask "diffscope" do
   end
 
   auto_updates true
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Diffscope.app"
 
   # Diffscope isn't notarized yet, so remove the quarantine flag that would
   # make macOS block the first launch.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Diffscope.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         ["-dr", "com.apple.quarantine", "{{appdir}}/Diffscope.app"],
+        must_succeed: false
   end
 
   zap trash: [
