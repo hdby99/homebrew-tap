@@ -1,6 +1,6 @@
 cask "diffscope" do
-  version "0.6.6"
-  sha256 "202e33b793b27a60a7707c74aeb5bfae3c4597e1a4af8a0a0d567faf63ed593e"
+  version "0.6.7"
+  sha256 "3a59d26417e929178eacf8ad735500738de6d799c514c67fd94d40751eb4aa79"
 
   url "https://github.com/hdby99/diffscope/releases/download/v#{version}/Diffscope-#{version}-macOS-universal.zip"
   name "Diffscope"
