@@ -25,8 +25,5 @@ cask "diffscope" do
         must_succeed: false
   end
 
-  zap trash: [
-    "~/Library/Application Support/Diffscope",
-    "~/.config/diffscope",
-  ]
+  zap trash: "~/Library/Application Support/Diffscope"
 end
